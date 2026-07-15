@@ -12,7 +12,7 @@ I also create practical AI tools that help artists, educators, and creators turn
 
 - [AI Video Director](https://ai-video-director-349904535211.asia-south1.run.app) — Step-by-step AI video planning and directing
 - [Prompt Translation Craft](https://ai-studio-9155.ai.studio/) — Multilingual prompt translation and refinement
-- **Kling AI Video Prompt Generator** — 200K+ conversations on ChatGPT
+- [Kling AI Video Prompt Generator](https://chatgpt.com/g/g-vemt8rnKc-kling-ai-video-prompt-generator) — 200K+ conversations on ChatGPT
 
 ## Art & Research
 
